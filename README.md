@@ -94,5 +94,3 @@ Survive endless waves of zombies by eliminating enemies, collecting medicine, ma
 ## 👨‍💻 Author
 
 **Sazid Ahmed**
-
-```
